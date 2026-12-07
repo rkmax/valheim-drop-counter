@@ -1,0 +1,9 @@
+{
+  "name": "DropCounter",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/rkmax/valheim-drop-counter",
+  "description": "Shows the hidden kill countdown behind Valheim's rare drops (trophies, Hexen moulds and the like), so you know on which kill the item comes.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2351"
+  ]
+}
